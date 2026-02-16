@@ -1,11 +1,26 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    
 </head>
 <body>
-    
+    <H2>JavaScript Callback</H2>
+
+    <script>
+
+        function greeting(name){
+            alert(`Hello ${name}`);
+        }
+
+        function processUserInput(callback){
+            var name = prompt("Please enter your name.");
+            callback(name);
+        }   
+
+        function myFunction(){
+            processUserInput(greeting);
+        }
+
+    </script>
 </body>
 </html>
